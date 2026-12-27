@@ -1,12 +1,16 @@
-Snooker Master 1.0.0
+Snooker Master 1.0.1
 
-The first release.
-- A full-size table with two views. Press a ball from above to go down behind the shot.
-- Pull and let go, or real cueing, with spin, swerve and a raised cue.
-- The real rules, with a referee who calls the score and an explanation for every foul.
-- Eleven computer opponents, a three-season career, 60 puzzles, quick games, a lesson and a new table every day.
-- Matches with a friend, on one phone or two over the same Wi-Fi or a hotspot.
-- Twelve cues, six chalks and six cloths to win, breaks saved as videos, and a copy of your progress to keep.
-- Phones, tablets and foldables, in eleven languages.
+Twenty faults put right. Nothing has been added, and your record, career and matches are kept.
+- A match stays on the screen when the phone gets a new wallpaper or theme, and you're taken back to it if the phone has closed the app.
+- With a phone each, a match no longer sticks after the Wi-Fi drops or somebody's app is closed, and you can play again straight afterwards.
+- A shot counts even if the app is closed while the balls are still rolling.
+- For a free ball, all seven balls can be named on a narrow phone. The black was missing.
+- Saving a copy of your progress always writes the whole file.
+- A friend's link works while you're waiting in your own lobby, and Back goes back when you're asked for your name.
+- After a match you carried on with, the other player breaks in the next one.
+- The scoreboard changes language with everything else.
+- Starting Snookers again no longer makes the screen stutter, and the clock never shows 60 seconds.
+
+If you play with a phone each, both of you should update.
 
 Needs Android 10 or later.
