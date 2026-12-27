@@ -1,10 +1,11 @@
-Snooker Master 1.0.2
+Snooker Master 1.0.3
 
-Move the table with two fingers.
-- Twist two fingers to turn the table in the close-up. Spread and pinch still zoom, and sliding two fingers still goes round it.
-- A pinch no longer tips the table by accident, and a slide no longer zooms.
-- New players are shown how, once, on their first shot. If you already have the game, you won't see it.
+The ball goes where the line points.
+- Once you've set the line, it stays put. The ball goes down it at any power, with any top, screw or side. Before, a hard shot could send it wide of a line that looked right.
+- Spin still changes where the white goes after it hits the ball.
+- New in Settings: Advanced cueing. Turn it on and side on the white moves the line, as on a real table. Without side, the line still stays put. It's off until you choose it.
+- Playing a friend on two phones? Update both, so that every shot comes out the same on each.
 
-Your record, career and matches are kept.
+Your record, career, puzzles and matches are kept.
 
 Needs Android 10 or later.
