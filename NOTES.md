@@ -9,7 +9,7 @@ Twenty faults put right. Nothing has been added, and your record, career and mat
 - A friend's link works while you're waiting in your own lobby, and Back goes back when you're asked for your name.
 - After a match you carried on with, the other player breaks in the next one.
 - The scoreboard changes language with everything else.
-- Starting Snookers again no longer makes the screen stutter, and the clock never shows 60 seconds.
+- Starting "Get out of that" again no longer makes the screen stutter, and the clock in Beat the clock never shows 60 seconds.
 
 If you play with a phone each, both of you should update.
 
