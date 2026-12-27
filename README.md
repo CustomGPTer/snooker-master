@@ -15,6 +15,7 @@ A full-size snooker table on your phone or tablet. See the whole table from abov
 ### The table
 
 - **Two views, one press apart:** plan the break from above and play the shot close up. In a crowd of reds, a magnifier opens so you get the right one.
+- **Move the table with two fingers:** pinch to zoom, twist to turn it, slide to look round.
 - **Balls that behave:** screw, follow, side, swerve and throw come from how the balls really move.
 - **Your way of cueing:** pull and let go, or real cueing with a push. For either hand, with as much or as little aiming help as you want.
 
@@ -44,7 +45,7 @@ A full-size snooker table on your phone or tablet. See the whole table from abov
 
 - **Official download:** [torusapps.com/snooker-master](https://torusapps.com/snooker-master/), with the game's screens, release notes and privacy X-ray.
 - **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/snooker-master/releases).
-- **Needs:** Android 10 or later. **Works on:** phones, tablets and foldables. **Size:** 27.3 MB.
+- **Needs:** Android 10 or later. **Works on:** phones, tablets and foldables. **Size:** 27.4 MB.
 - **Updates:** the [Torus Apps app](https://torusapps.com/torusapps/) keeps it up to date.
 
 ## Privacy
