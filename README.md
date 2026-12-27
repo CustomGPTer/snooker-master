@@ -15,7 +15,8 @@ A full-size snooker table on your phone or tablet. See the whole table from abov
 ### The table
 
 - **Two views, one press apart:** plan the break from above and play the shot close up. In a crowd of reds, a magnifier opens so you get the right one.
-- **Move the table with two fingers:** pinch to zoom, twist to turn it, slide to look round.
+- **Move the table with two fingers:** pinch to zoom, right out to the whole table, twist to turn it, slide to look round.
+- **Cushion shots you can see:** the line carries on off the cushion to show where the white goes next, bent by your side and power.
 - **The ball goes where the line points**, at any power and with any spin. For a real test, turn on Advanced cueing and side moves the line too.
 - **Balls that behave:** screw, follow, side and swerve come from how the balls really move.
 - **Your way of cueing:** pull and let go, or real cueing with a push. For either hand, with as much or as little aiming help as you want.
