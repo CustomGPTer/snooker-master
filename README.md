@@ -29,8 +29,8 @@ A full-size snooker table on your phone or tablet. See the whole table from abov
 
 ### Ways to play
 
-- **Eleven computer opponents** at seven levels, who play safe and lay snookers too.
-- **A career** over three seasons, with a list of twelve to climb and a rival to beat.
+- **Fifteen computer opponents** at seven levels, who play safe and lay snookers too.
+- **A career** over three seasons, with a list of sixteen to climb and a rival to beat. The best players only turn up at the bigger events.
 - **Sixty puzzles**, each proved possible.
 - **Quick games** and a new table every day.
 - **A friend**, on one phone or two over the same Wi-Fi or a hotspot. No internet needed.
