@@ -1,12 +1,12 @@
-Snooker Master 1.0.6
+Snooker Master 1.0.7
 
-Quieter background, tidier settings.
-- Background sounds have their own level in Settings, for the room and the crowd. They start on Low. The referee, the balls and the buttons are under Other sounds.
-- The yellow line on the small table is now as long as the one on the big table, so you can see where the ball is going on both.
-- The languages in Settings are folded away. Press Language to open the list.
+Better replays, new players and a clearer view.
+- Replays now show the whole shot, from the strike to the pot, and slow down as the ball drops. Choose Best shots, Every pot or Off in Settings.
+- After an in-off you see the whole table, so you can pick the best spot for the white. Two fingers zoom in.
+- Four new opponents: Derek, Sheila, Kev and Priya. The career list is now sixteen.
+- In a career, the best players only turn up at the bigger events, however high you're ranked.
+- When a frame can't be won, it's given up for you after four seconds. Press Play on to carry on. You can switch this off in Settings.
 
-If you'd chosen a sound level, it carries over to Other sounds. If you'd turned the sound off, it all stays off.
-
-Your record, career, puzzles and matches are kept.
+A career you've already started carries on. Your record, puzzles and matches are kept.
 
 Needs Android 10 or later.
